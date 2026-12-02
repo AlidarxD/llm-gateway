@@ -1,5 +1,7 @@
 # llm-gateway
 
+[![CI](https://github.com/AlidarxD/llm-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/AlidarxD/llm-gateway/actions/workflows/ci.yml)
+
 An OpenAI-compatible API gateway that sits between your apps and LLM providers. Point any OpenAI SDK at it and get **provider fallback, per-key rate limits and budgets, PII redaction, response caching, cost tracking and observability** without touching application code.
 
 ```
